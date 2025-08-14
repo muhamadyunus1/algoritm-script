@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Funksiya amallari</title>
+</head>
+<body>
+  <script>
+    // 1. Yoshingizni hisoblash
+    function hisoblaYosh(tugilganYil) {
+      const hozirgiYil = new Date().getFullYear();
+      return hozirgiYil - tugilganYil;
+    }
+
+    // 2. Ko‘paytirish
+    function kopaytir(a, b) {
+      return a * b;
+    }
+
+    // 3. Bo‘lish
+    function bol(a, b) {
+      if (b == 0) {
+        return "0 ga bo‘lish mumkin emas!";
+      }
+      return a / b;
+    }
+
+    // 4. Qo‘shish
+    function qosh(a, b) {
+      return a + b;
+    }
+
+    // 5. Ayirish
+    function ayr(a, b) {
+      return a - b;
+    }
+
+    
+    let yil = prompt("Tug‘ilgan yilingizni kiriting:");
+    alert("Sizning yoshingiz: " + hisoblaYosh(Number(yil)));
+
+    let a1 = prompt("Ko‘paytirish uchun 1-son:");
+    let b1 = prompt("Ko‘paytirish uchun 2-son:");
+    alert("Natija (ko‘paytirish): " + kopaytir(Number(a1), Number(b1)));
+
+
+    let a2 = prompt("Bo‘lish uchun 1-son:");
+    let b2 = prompt("Bo‘lish uchun 2-son:");
+    alert("Natija (bo‘lish): " + bol(Number(a2), Number(b2)));
+
+    
+    let a3 = prompt("Qo‘shish uchun 1-son:");
+    let b3 = prompt("Qo‘shish uchun 2-son:");
+    alert("Natija (qo‘shish): " + qosh(Number(a3), Number(b3)));
+
+    // 5. Ayirish
+    let a4 = prompt("Ayirish uchun 1-son:");
+    let b4 = prompt("Ayirish uchun 2-son:");
+    alert("Natija (ayirish): " + ayr(Number(a4), Number(b4)));
+  </script>
+</body>
+</html>
